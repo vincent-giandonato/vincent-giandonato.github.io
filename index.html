@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vincent Giandonato | Data Analyst</title>
+<meta name="description" content="Resume of Vincent Giandonato, data analyst focused on data quality, visualization and client reporting.">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1c1f23;
+    --muted: #5b6168;
+    --rule: #d9d6cf;
+    --accent: #0f5c63;
+    --chip: #eef3f2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171a;
+      --ink: #e8e6e1;
+      --muted: #9aa1a8;
+      --rule: #2d3236;
+      --accent: #6cc4c9;
+      --chip: #1d2427;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.55 Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  }
+  .sans, h1, h2, .meta, .links, .dates, .label {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { margin-bottom: 36px; }
+  h1 { font-size: 2.3rem; line-height: 1.1; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .tagline { margin: 0 0 18px; font-size: 1.15rem; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 0.9rem; }
+  .links a {
+    display: inline-block; padding: 6px 12px; border: 1px solid var(--rule); border-radius: 999px;
+    color: var(--ink); text-decoration: none; background: var(--chip);
+  }
+  .links a:hover, .links a:focus-visible { border-color: var(--accent); color: var(--accent); }
+  .links a.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  .links a.primary:hover { opacity: 0.9; color: var(--bg); }
+  section { margin-top: 40px; }
+  h2 {
+    font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);
+    margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+  }
+  .entry { margin: 0 0 26px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  h3 { font-size: 1.05rem; margin: 0; line-height: 1.3; }
+  .org { font-weight: 600; }
+  .dates { font-size: 0.85rem; color: var(--muted); white-space: nowrap; }
+  .role { margin: 18px 0 0; }
+  .role + ul { margin-top: 6px; }
+  .note { margin: 2px 0 0; color: var(--muted); font-style: italic; font-size: 0.95rem; }
+  ul { margin: 8px 0 0; padding-left: 1.15rem; }
+  li { margin: 0 0 5px; }
+  li::marker { color: var(--accent); }
+  .skills { display: grid; grid-template-columns: 170px 1fr; gap: 10px 20px; margin: 0; }
+  .skills dt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; font-size: 0.9rem; }
+  .skills dd { margin: 0; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }
+  a { color: var(--accent); }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    main { padding: 36px 18px 56px; }
+    h1 { font-size: 1.9rem; }
+    .skills { grid-template-columns: 1fr; gap: 2px; }
+    .skills dd { margin-bottom: 12px; }
+  }
+  @media print {
+    :root { --bg: #fff; --ink: #000; --muted: #333; --rule: #999; --accent: #000; --chip: #fff; }
+    body { font-size: 11pt; }
+    main { padding: 0; max-width: none; }
+    .links { display: none; }
+    section, .entry { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Vincent Giandonato</h1>
+    <p class="tagline">Data Analyst | Data Quality, Visualization &amp; Client Reporting</p>
+    <ul class="links">
+      <li><a class="primary" href="Vincent_Giandonato_Resume.pdf">Download PDF</a></li>
+      <li><a href="mailto:vincent8g@gmail.com">vincent8g@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/vincent-giandonato">LinkedIn</a></li>
+      <li><a href="https://github.com/vincent-giandonato">GitHub</a></li>
+    </ul>
+  </header>
+
+  <section aria-labelledby="exp">
+    <h2 id="exp">Experience</h2>
+
+    <div class="entry">
+      <div class="row">
+        <h3 class="org">DarkVision Technologies, North Vancouver, BC</h3>
+        <span class="dates">Feb 2024 – Mar 2026</span>
+      </div>
+
+      <div class="row role">
+        <h3>In-Line Inspection Research Analyst</h3>
+        <span class="dates">Mar 2025 – Mar 2026</span>
+      </div>
+      <ul>
+        <li>Analyzed unstructured phased array ultrasound imaging data from Kraken, a new pipeline in-line inspection (ILI) product, annotating features and defects and building Python 3D visualizations for client inspection reports.</li>
+        <li>Designed and led a technical training program that supported team growth from 3 to 20 analysts.</li>
+        <li>Joined during early testing and helped take Kraken to production (PPIM 2026 Innovation Award), partnering with ML, data science and product teams.</li>
+        <li>Wrote the anomaly and defect definitions agreed with ML scientists and pipeline engineers, so one dataset could serve both client reports and ML training labels. Kept the business glossary in Confluence.</li>
+        <li>Reconciled clients’ previous inspection reports (structured CSV files) with new data, locating each reported defect (e.g., 40% wall loss) and investigating any that did not line up.</li>
+        <li>Imported inspection data from AWS into internal software and aligned it, recorded as tool distance along the pipeline, to reference markers so features matched their locations on the pipeline map.</li>
+        <li>Reworked exploratory Python notebooks into repeatable tooling that enabled the broader analyst team to generate standardized 3D renders and diagnostic overlays for client reporting.</li>
+        <li>Troubleshot data lineage, including forked records, and worked with engineering on metadata design.</li>
+        <li>Signed off inspection data as a Level 2 analyst and reviewed defect distributions to flag outliers and possible analyst errors.</li>
+      </ul>
+
+      <div class="row role">
+        <h3>Quality Control Analyst</h3>
+        <span class="dates">Jan 2025 – Mar 2025</span>
+      </div>
+      <ul>
+        <li>Redesigned the team-wide analyst workflow checklist used by 20–25 analysts across ~30 projects per month, restructuring it into nested sub-lists that cut required checks roughly in half while preserving coverage.</li>
+        <li>Partnered with QC and project teams to define a three-tier error severity classification, standardizing how defects were categorized across the analyst organization.</li>
+        <li>Maintained structural consistency of the checklist schema so the Data Development team could reliably extract it into real-time project dashboards used by analysts, management, sales, and executives.</li>
+        <li>Reviewed and validated client-facing reports prior to delivery, and maintained SOP documentation supporting a 95% quality rating.</li>
+        <li>Worked with the QC and product teams in weekly and biweekly quality reviews to find root causes and implement solutions.</li>
+        <li>Trained 8 new analysts over 3 weeks in ultrasound data processing and quality protocols.</li>
+      </ul>
+
+      <div class="row role">
+        <h3>Well Integrity Data Analyst</h3>
+        <span class="dates">Feb 2024 – Dec 2024</span>
+      </div>
+      <ul>
+        <li>Reviewed and validated computer vision model output to identify defects in 40+ oil and gas wells.</li>
+        <li>Developed detailed visualizations, including spreadsheets and 3D renders, to communicate analytical findings.</li>
+        <li>Matched downhole data to casing collars, joints and previous logs by depth.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3 class="org">Eastern University</h3>
+        <span class="dates">Mar 2023 – Jun 2024</span>
+      </div>
+      <p class="note">Graduate Assistant, Machine Learning (Part-time, ~10 hours/week)</p>
+      <ul>
+        <li>Mentored graduate students in data preparation, Python programming, model implementation, and evaluation using Scikit-Learn in Jupyter Notebooks.</li>
+        <li>Guided students through end-to-end machine learning projects, including building data transformation pipelines, from model evaluation to presenting results.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="proj">
+    <h2 id="proj">Projects</h2>
+
+    <div class="entry">
+      <div class="row">
+        <h3>House Sit Map <span class="note">(personal project)</span></h3>
+        <span class="dates">Sep 2026 – present</span>
+      </div>
+      <ul>
+        <li>Built, using Claude Code, a scheduling tool (Python, Flask, Anthropic API) that decides which house-sitting assignments to apply to, pairing a deterministic constraint engine with a tiered LLM pipeline.</li>
+        <li>Cut per-listing inference cost 80% (5.2¢ → 1.1¢) by instrumenting a tool-using agent loop, identifying that the routine path re-sent full context every turn while calling the same three tools in fixed order, and replacing that path with pre-computed inputs to a single structured call.</li>
+        <li>Built guardrails into an AI agent (Anthropic SDK tool runner): read-only tools, turn and search caps, a test-locked tool list and an audit trail, so it cannot change user data; tested with pytest (150 tests).</li>
+        <li>Grounded model output in its source: code checks that every date the model extracts is quoted verbatim from the input.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>R&amp;D Competition Finalist, ML-Assisted Defect Library <span class="note">(DarkVision)</span></h3>
+        <span class="dates">Q4 2025</span>
+      </div>
+      <ul>
+        <li>Defined the solution concept and data-processing approach for an ML-assisted defect library, a searchable tool that ranked unlabelled images by semantic similarity to labelled defects; collaborated with software and ML teams on a prototype tested on a sample set.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Artificial Neural Network <span class="note">(coursework, Eastern University)</span></h3>
+      </div>
+      <ul>
+        <li>Used Scikit-Learn to standardize and preprocess data, trained a sequential neural network in TensorFlow and Keras, and built 3D Matplotlib plots of data with predictions.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Banking Database Project <span class="note">(coursework, Eastern University)</span></h3>
+      </div>
+      <ul>
+        <li>Designed SQL DDL for a relational schema, ensuring correct primary keys, constraints, and data types. Queried the database to extract insights on customer patterns and account usage.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="edu">
+    <h2 id="edu">Education</h2>
+    <div class="entry">
+      <div class="row">
+        <h3>Master of Science in Data Science, Eastern University</h3>
+        <span class="dates">July 2023</span>
+      </div>
+      <p class="note">Coursework includes machine learning, data manipulation with Python, database management with SQL, and regression and time series analysis.</p>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <h3>Bachelor of Business Administration, Minor in Biology, Colorado Mesa University</h3>
+        <span class="dates">May 2019</span>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <h3>Certification</h3>
+      </div>
+      <p style="margin:2px 0 0">Snowflake</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl class="skills">
+      <dt>Languages and libraries</dt>
+      <dd>Python (Pandas, NumPy, Scikit-learn, Matplotlib), SQL, R, TensorFlow, Keras, XGBoost, Tableau</dd>
+      <dt>Data and tools</dt>
+      <dd>Excel (VBA macros), Jupyter Notebooks, Git and GitHub, Jira, Confluence, Microsoft 365 (Teams, PowerPoint), command line, 3D visualization and rendering, unstructured (imaging) data</dd>
+      <dt>Applied AI</dt>
+      <dd>Anthropic API (tool use, structured outputs, prompt caching), agentic systems, LLM cost optimization, Flask, pytest, GitHub Copilot, Cursor, Claude Code</dd>
+      <dt>Domain</dt>
+      <dd>Phased array ultrasound image processing, data labelling and annotation, data cleansing, data definitions and glossaries, root cause analysis, quality control and SOPs, requirements gathering, spatial data alignment, training and onboarding</dd>
+    </dl>
+  </section>
+
+  <footer>Contact by email or LinkedIn. A PDF copy of this resume is available above.</footer>
+</main>
+</body>
+</html>
